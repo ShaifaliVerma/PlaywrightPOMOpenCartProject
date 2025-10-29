@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [Regression_Testng]" guice-stage="DEVELOPMENT">
+  <test thread-count="5" name="Regression_Testng(failed)">
+    <classes>
+      <class name="com.qa.PlayWrightTestScripts.LoginTest">
+        <methods>
+          <include name="checkForgetLinkVisibility"/>
+          <include name="loginPageNavigationTest"/>
+          <include name="appLogin"/>
+          <include name="setupMethod"/>
+        </methods>
+      </class> <!-- com.qa.PlayWrightTestScripts.LoginTest -->
+    </classes>
+  </test> <!-- Regression_Testng(failed) -->
+</suite> <!-- Failed suite [Regression_Testng] -->

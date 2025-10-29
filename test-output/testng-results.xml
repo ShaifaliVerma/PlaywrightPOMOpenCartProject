@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="6" passed="6" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-10-27T17:30:24 IST" name="Default suite" finished-at="2025-10-27T17:30:36 IST" duration-ms="11873">
+    <groups>
+    </groups>
+    <test started-at="2025-10-27T17:30:24 IST" name="Default test" finished-at="2025-10-27T17:30:36 IST" duration-ms="11873">
+      <class name="com.qa.PlayWrightTestScripts.AddressBookTest">
+        <test-method is-config="true" signature="setupMethod()[pri:0, instance:com.qa.PlayWrightTestScripts.AddressBookTest@402e37bc]" started-at="2025-10-27T17:30:24 IST" name="setupMethod" finished-at="2025-10-27T17:30:32 IST" duration-ms="8282" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setupMethod -->
+        <test-method signature="loginPageNavigatiion()[pri:1, instance:com.qa.PlayWrightTestScripts.AddressBookTest@402e37bc]" started-at="2025-10-27T17:30:32 IST" name="loginPageNavigatiion" finished-at="2025-10-27T17:30:32 IST" duration-ms="415" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginPageNavigatiion -->
+        <test-method signature="appLogin()[pri:2, instance:com.qa.PlayWrightTestScripts.AddressBookTest@402e37bc]" started-at="2025-10-27T17:30:32 IST" name="appLogin" finished-at="2025-10-27T17:30:33 IST" duration-ms="549" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- appLogin -->
+        <test-method signature="navigationToAddressBook()[pri:3, instance:com.qa.PlayWrightTestScripts.AddressBookTest@402e37bc]" started-at="2025-10-27T17:30:33 IST" name="navigationToAddressBook" finished-at="2025-10-27T17:30:34 IST" duration-ms="627" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- navigationToAddressBook -->
+        <test-method signature="addAddressBook()[pri:4, instance:com.qa.PlayWrightTestScripts.AddressBookTest@402e37bc]" started-at="2025-10-27T17:30:34 IST" name="addAddressBook" finished-at="2025-10-27T17:30:35 IST" duration-ms="992" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- addAddressBook -->
+        <test-method signature="editAddressBook()[pri:5, instance:com.qa.PlayWrightTestScripts.AddressBookTest@402e37bc]" started-at="2025-10-27T17:30:35 IST" name="editAddressBook" finished-at="2025-10-27T17:30:35 IST" duration-ms="805" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- editAddressBook -->
+        <test-method signature="deleteAddressBook()[pri:6, instance:com.qa.PlayWrightTestScripts.AddressBookTest@402e37bc]" started-at="2025-10-27T17:30:35 IST" name="deleteAddressBook" finished-at="2025-10-27T17:30:36 IST" duration-ms="118" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- deleteAddressBook -->
+      </class> <!-- com.qa.PlayWrightTestScripts.AddressBookTest -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
